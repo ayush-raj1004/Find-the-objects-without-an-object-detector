@@ -4,270 +4,233 @@
     1536,
     1024
   ],
-  "processing_time_ms": 276.0,
+  "processing_time_ms": 266.0,
   "counts": {
     "Apple": 4,
-    "Orange": 3,
+    "Orange": 2,
     "Unknown": 0,
-    "Total_fruit": 7
+    "Total_fruit": 6
   },
   "detections": [
     {
       "id": "Apple_1",
       "label": "Apple",
-      "similarity_score": 0.848,
+      "similarity_score": 0.874,
       "class_scores": {
-        "Apple": 0.848,
-        "Orange": 0.361
+        "Apple": 0.874,
+        "Orange": 0.32
       },
       "bbox_xywh": [
-        0,
-        34,
+        10,
+        41,
         379,
-        410
+        415
       ],
       "centre_xy": [
-        191,
-        238
+        201,
+        245
       ],
       "features": {
-        "area_px": 115957,
-        "perimeter_px": 1315.5,
-        "aspect_ratio": 1.093,
-        "circularity": 0.842,
-        "solidity": 0.985,
-        "median_hue": 0.0,
-        "texture": 5.4,
+        "area_px": 121487,
+        "perimeter_px": 1323.1,
+        "aspect_ratio": 1.104,
+        "circularity": 0.872,
+        "solidity": 0.989,
+        "median_hue": -1.0,
+        "texture": 4.99,
         "hu_moments": [
           0.79,
-          3.85,
-          4.11,
-          6.96,
-          12.5,
-          8.89,
-          13.19
+          3.72,
+          4.18,
+          7.06,
+          12.92,
+          9.11,
+          12.77
         ]
       }
     },
     {
       "id": "Apple_2",
       "label": "Apple",
-      "similarity_score": 0.816,
+      "similarity_score": 0.875,
       "class_scores": {
-        "Apple": 0.816,
-        "Orange": 0.351
+        "Apple": 0.875,
+        "Orange": 0.318
       },
       "bbox_xywh": [
         396,
-        36,
-        365,
-        396
+        41,
+        377,
+        415
       ],
       "centre_xy": [
-        558,
-        220
+        584,
+        245
       ],
       "features": {
-        "area_px": 88615,
-        "perimeter_px": 1735.3,
-        "aspect_ratio": 1.05,
-        "circularity": 0.37,
-        "solidity": 0.811,
-        "median_hue": 1.0,
-        "texture": 5.86,
+        "area_px": 120266,
+        "perimeter_px": 1321.9,
+        "aspect_ratio": 1.105,
+        "circularity": 0.865,
+        "solidity": 0.987,
+        "median_hue": -1.0,
+        "texture": 4.88,
         "hu_moments": [
-          0.72,
-          3.0,
-          3.69,
-          3.87,
-          -8.96,
-          -5.45,
-          -7.66
+          0.79,
+          3.62,
+          4.2,
+          6.97,
+          12.64,
+          8.86,
+          12.77
         ]
       }
     },
     {
       "id": "Apple_3",
       "label": "Apple",
-      "similarity_score": 0.859,
+      "similarity_score": 0.874,
       "class_scores": {
-        "Apple": 0.859,
-        "Orange": 0.341
+        "Apple": 0.874,
+        "Orange": 0.318
       },
       "bbox_xywh": [
         778,
-        55,
-        365,
-        389
+        41,
+        379,
+        415
       ],
       "centre_xy": [
-        960,
-        247
+        965,
+        245
       ],
       "features": {
-        "area_px": 108913,
-        "perimeter_px": 1263.2,
-        "aspect_ratio": 1.079,
-        "circularity": 0.858,
-        "solidity": 0.985,
-        "median_hue": 0.0,
-        "texture": 4.62,
+        "area_px": 120557,
+        "perimeter_px": 1325.7,
+        "aspect_ratio": 1.106,
+        "circularity": 0.862,
+        "solidity": 0.988,
+        "median_hue": -1.0,
+        "texture": 4.93,
         "hu_moments": [
-          0.8,
-          3.95,
-          4.33,
-          7.24,
-          13.56,
-          9.49,
-          13.05
+          0.79,
+          3.65,
+          4.19,
+          6.96,
+          12.69,
+          8.91,
+          12.68
         ]
       }
     },
     {
       "id": "Apple_4",
       "label": "Apple",
-      "similarity_score": 0.853,
+      "similarity_score": 0.874,
       "class_scores": {
-        "Apple": 0.853,
-        "Orange": 0.384
+        "Apple": 0.874,
+        "Orange": 0.319
       },
       "bbox_xywh": [
         1159,
-        48,
-        377,
-        394
+        41,
+        374,
+        415
       ],
       "centre_xy": [
-        1345,
-        237
+        1344,
+        245
       ],
       "features": {
-        "area_px": 113573,
-        "perimeter_px": 1276.7,
-        "aspect_ratio": 1.106,
-        "circularity": 0.876,
-        "solidity": 0.991,
-        "median_hue": 1.0,
-        "texture": 6.08,
+        "area_px": 119494,
+        "perimeter_px": 1320.3,
+        "aspect_ratio": 1.119,
+        "circularity": 0.861,
+        "solidity": 0.988,
+        "median_hue": -1.0,
+        "texture": 4.83,
         "hu_moments": [
           0.79,
-          3.72,
+          3.55,
           4.19,
-          6.8,
-          12.44,
-          8.77,
-          12.46
+          6.88,
+          12.56,
+          8.78,
+          12.56
         ]
       }
     },
     {
       "id": "Orange_1",
       "label": "Orange",
-      "similarity_score": 0.728,
+      "similarity_score": 0.937,
       "class_scores": {
-        "Apple": 0.275,
-        "Orange": 0.728
+        "Apple": 0.347,
+        "Orange": 0.937
       },
       "bbox_xywh": [
-        538,
-        154,
-        185,
-        283
+        214,
+        482,
+        487,
+        492
       ],
       "centre_xy": [
-        658,
-        305
+        457,
+        725
       ],
       "features": {
-        "area_px": 21709,
-        "perimeter_px": 865.4,
-        "aspect_ratio": 2.093,
-        "circularity": 0.364,
-        "solidity": 0.707,
-        "median_hue": 12.0,
-        "texture": 5.32,
+        "area_px": 185014,
+        "perimeter_px": 1610.0,
+        "aspect_ratio": 1.022,
+        "circularity": 0.897,
+        "solidity": 0.994,
+        "median_hue": 15.0,
+        "texture": 3.29,
         "hu_moments": [
-          0.43,
-          1.02,
-          2.27,
-          3.21,
-          -6.14,
-          -3.75,
-          -6.06
+          0.8,
+          5.05,
+          5.4,
+          8.9,
+          16.07,
+          11.43,
+          -16.61
         ]
       }
     },
     {
       "id": "Orange_2",
       "label": "Orange",
-      "similarity_score": 0.931,
+      "similarity_score": 0.938,
       "class_scores": {
-        "Apple": 0.359,
-        "Orange": 0.931
+        "Apple": 0.346,
+        "Orange": 0.938
       },
       "bbox_xywh": [
-        214,
-        480,
-        480,
-        499
+        838,
+        482,
+        487,
+        492
       ],
       "centre_xy": [
-        454,
-        726
+        1081,
+        725
       ],
       "features": {
-        "area_px": 186886,
-        "perimeter_px": 1621.2,
-        "aspect_ratio": 1.054,
-        "circularity": 0.894,
-        "solidity": 0.992,
-        "median_hue": 15.0,
-        "texture": 3.63,
-        "hu_moments": [
-          0.8,
-          4.24,
-          5.13,
-          7.95,
-          14.72,
-          10.39,
-          14.58
-        ]
-      }
-    },
-    {
-      "id": "Orange_3",
-      "label": "Orange",
-      "similarity_score": 0.931,
-      "class_scores": {
-        "Apple": 0.362,
-        "Orange": 0.931
-      },
-      "bbox_xywh": [
-        842,
-        485,
-        480,
-        497
-      ],
-      "centre_xy": [
-        1082,
-        730
-      ],
-      "features": {
-        "area_px": 186797,
-        "perimeter_px": 1617.8,
-        "aspect_ratio": 1.052,
+        "area_px": 185112,
+        "perimeter_px": 1610.0,
+        "aspect_ratio": 1.02,
         "circularity": 0.897,
-        "solidity": 0.993,
+        "solidity": 0.994,
         "median_hue": 15.0,
-        "texture": 3.62,
+        "texture": 3.31,
         "hu_moments": [
           0.8,
-          4.3,
-          5.19,
-          8.07,
-          14.93,
-          10.52,
-          14.79
+          5.08,
+          5.41,
+          8.9,
+          16.08,
+          11.45,
+          -16.56
         ]
       }
     }
